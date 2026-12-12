@@ -1,6 +1,6 @@
 # About Me
 
-Hey, I'm Stephen Isaac Ngbo 👋
+Hey, I'm Isaac Stephen Ngbo 👋
 
 Full-stack & Web3 builder focused on clean systems, TypeScript backends, privacy-preserving smart contracts, and shipping products that work.
 
